@@ -1,8 +1,8 @@
 fastapi
-uvicorn 
 pydantic
-pymongo 
-motor
-python-dotenv
-requests
-bson
+uvicorn
+pymongo
+python-multipart
+passlib[bcrypt]
+email-validator
+bson==0.5.10

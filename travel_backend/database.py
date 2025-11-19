@@ -1,7 +1,7 @@
 from pymongo import MongoClient
-
 MONGO_URL = "mongodb://localhost:27017/"
 client = MongoClient(MONGO_URL)
 
-busStand_collection = client["busStand_database"]
+db = client["travel_db"]
+bus_stands_collection = db["bus_stands"]
 
